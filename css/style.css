@@ -1,0 +1,363 @@
+/* General Styles */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    background-color: #1A2238;
+    color: #F0EAD6;
+    scroll-behavior: smooth;
+}
+
+a {
+    color: #FDB813;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+/* Header */
+header {
+    background-color: #2A344D;
+    padding: 1rem 2rem;
+    border-bottom: 1px solid #12182B;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #FDB813;
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    align-items: center;
+}
+
+nav ul li {
+    margin-left: 2rem;
+}
+
+nav ul li a {
+    font-weight: bold;
+    color: #F0EAD6;
+}
+
+.btn-get-started {
+    background-color: #FDB813;
+    color: #1A2238;
+    padding: 0.6rem 1.2rem;
+    border-radius: 4px;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.btn-get-started:hover {
+    background-color: #FFC72C;
+    text-decoration: none;
+}
+
+/* Main Content */
+main {
+    padding: 1rem;
+}
+
+/* Hero Section */
+.hero {
+    position: relative;
+    text-align: center;
+    color: white;
+}
+
+.hero img {
+    width: 100%;
+    height: 75vh;
+    object-fit: cover;
+    opacity: 0.9;
+}
+
+.hero-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: rgba(26, 34, 56, 0.4);
+    padding: 2rem;
+    border-radius: 8px;
+}
+
+.hero-text h1 {
+    font-size: 3rem;
+    margin: 0;
+    color: #FDB813;
+}
+
+/* Sections */
+section {
+    padding-top: 5rem; 
+}
+
+.mission, .featured-projects, .stats, .page-header, .contact-section, .project-gallery, .social-media-section, .about-layout {
+    padding: 2rem 0;
+    text-align: center;
+}
+
+.mission h2, .featured-projects h2, .stats h2, .page-header h1, .contact-section h1, .social-media-section h1, .about-text h2 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+    color: #FDB813;
+}
+
+/* Mission & About Layout */
+.mission-layout, .about-layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    align-items: center;
+    text-align: left;
+}
+
+/* Project Grid */
+.project-grid, .stat-grid, .social-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.project-card, .stat-item, .social-card {
+    background-color: #2A344D;
+    padding: 1.5rem;
+    border-radius: 8px;
+    border: 1px solid #12182B;
+}
+
+.project-card img, .social-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.project-card h3, .stat-item h3, .social-card-content p strong {
+    font-size: 1.5rem;
+    margin-top: 1rem;
+    color: #FDB813;
+}
+
+.social-card-content {
+    padding: 1rem 0 0 0;
+}
+
+/* Project Gallery */
+.gallery-item {
+    display: flex;
+    gap: 2rem;
+    background-color: #2A344D;
+    padding: 1.5rem;
+    border-radius: 8px;
+    border: 1px solid #12182B;
+    margin-bottom: 2rem;
+    text-align: left;
+    align-items: center;
+}
+
+.gallery-item img {
+    width: 40%;
+    object-fit: cover;
+}
+
+.gallery-item-info h3 {
+     color: #FDB813;
+}
+
+/* Contact Section */
+.contact-content-wrapper {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+    text-align: left;
+    margin-top: 2rem;
+}
+
+.contact-form-container {
+    background-color: #2A344D;
+    padding: 2rem;
+    border-radius: 8px;
+}
+
+.contact-info-container h3 {
+    font-size: 1.8rem;
+    color: #FDB813;
+    margin-bottom: 1.5rem;
+}
+
+.contact-info ul {
+    list-style: none;
+    padding: 0;
+}
+
+.contact-info ul li {
+    margin-bottom: 1rem;
+    display: flex;
+    align-items: center;
+}
+
+.contact-info ul li i {
+    color: #FDB813;
+    font-size: 1.2rem;
+    margin-right: 1rem;
+}
+
+.map-container {
+    margin-top: 2rem;
+}
+
+.map-container iframe {
+    width: 100%;
+    height: 250px;
+    border-radius: 8px;
+    filter: invert(90%) hue-rotate(240deg);
+}
+
+.form-group {
+    margin-bottom: 1.5rem;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+}
+
+.form-group input, .form-group textarea {
+    width: 100%;
+    padding: 0.8rem;
+    border-radius: 4px;
+    border: 1px solid #12182B;
+    background-color: #1A2238;
+    color: #F0EAD6;
+}
+
+button {
+    background-color: #FDB813;
+    color: #1A2238;
+    padding: 0.8rem 1.5rem;
+    border: none;
+    border-radius: 4px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: #FFC72C;
+}
+
+/* Footer */
+.site-footer {
+    background-color: #2A344D;
+    color: #F0EAD6;
+    padding: 2rem 2rem 1rem;
+    border-top: 1px solid #12182B;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 2rem;
+    margin-bottom: 2rem;
+}
+
+.footer-about, .footer-links, .footer-social, .footer-contact, .footer-subscribe {
+    flex: 1;
+    min-width: 200px;
+}
+
+.footer-about h3 {
+    font-size: 1.5rem;
+    color: #FDB813;
+}
+
+.footer-links h4, .footer-social h4, .footer-contact h4, .footer-subscribe h4 {
+    font-size: 1.2rem;
+    color: #FDB813;
+    margin-bottom: 1rem;
+}
+
+.footer-links ul, .footer-contact ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-links ul li, .footer-contact ul li {
+    margin-bottom: 0.5rem;
+}
+
+.footer-contact ul li i {
+    color: #FDB813;
+    font-size: 1.2rem;
+    margin-right: 1rem;
+}
+
+.footer-social a {
+    color: #F0EAD6;
+    font-size: 1.5rem;
+    margin-right: 1rem;
+    transition: color 0.3s;
+}
+
+.footer-social a:hover {
+    color: #FDB813;
+}
+
+.subscribe-form {
+    display: flex;
+}
+
+.subscribe-form input {
+    flex: 1;
+    padding: 0.8rem;
+    border-radius: 4px 0 0 4px;
+    border: 1px solid #12182B;
+    background-color: #1A2238;
+    color: #F0EAD6;
+    border-right: none;
+}
+
+.subscribe-form button {
+    padding: 0.8rem 1rem;
+    border-radius: 0 4px 4px 0;
+    background-color: #FDB813;
+    color: #1A2238;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.subscribe-form button:hover {
+    background-color: #FFC72C;
+}
+
+.footer-bottom {
+    text-align: center;
+    padding-top: 1rem;
+    border-top: 1px solid #12182B;
+}
